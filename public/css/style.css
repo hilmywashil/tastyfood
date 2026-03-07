@@ -36,7 +36,7 @@ p {
 /* HEADER STICKY */
 .header-sticky {
     text-transform: uppercase;
-    background-color: #fff;
+    background-color: #FFFFFF;
     width: 100%;
     display: flex;
     justify-content: center;
@@ -47,7 +47,7 @@ p {
     left: 0;
 
     z-index: 999;
-    transition: 0.4s;
+    transition: 0.3s;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
 }
 
@@ -153,7 +153,7 @@ p {
     align-items: center;
     padding: 170px 20px 100px 20px;
     background-image:
-        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url('../images/bg.jpg');
 
     background-size: cover;
@@ -169,7 +169,7 @@ p {
     align-items: center;
     padding: 100px 20px;
     background-image:
-        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
         url('../images/bg.jpg');
 
     background-size: cover;
@@ -188,6 +188,8 @@ p {
 
 /* BUTTON */
 .btn-black {
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
     display: inline-block;
     padding: 12px 50px;
     background-color: #000;
@@ -199,11 +201,40 @@ p {
 }
 
 .btn-black:hover {
+    cursor: pointer;
     color: #000;
     background-color: transparent;
 }
 
-/* HERO */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pagination a {
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    color: #333;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.pagination a:hover {
+    background: #000;
+    color: #fff;
+}
+
+.pagination .active {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+/* ======================================= HOME PAGE =======================================*/
 .hero {
     width: 100%;
     max-width: 1300px;
@@ -355,7 +386,7 @@ p {
 
 .card-image img {
     width: 100%;
-    height: 150px;
+    height: 200px;
     object-fit: cover;
     display: block;
 }
@@ -435,5 +466,515 @@ p {
     border-radius: 15px;
 }
 
-/* RESPONSIVE */
-@media (max-width: 1024px) {}
+/* ======================================= GLOBAL PAGE =======================================*/
+.wrapper-page {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px 200px 20px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../images/bg.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.page-banner {
+    text-transform: uppercase;
+    color: #FFFFFF;
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header-page {
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.header-page .logo h1 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.header-page .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.header-page .nav-link a {
+    color: #000;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.header-page .nav-link a:hover {
+    transform: translateY(-3px);
+}
+
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.page-header .logo h1 {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.page-header .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.page-header .nav-link a {
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.page-header .nav-link a:hover {
+    transform: translateY(-3px);
+}
+
+.page-title {
+    margin-top: 200px;
+}
+
+.page-title h1 {
+    font-size: 50px;
+}
+
+/* ======================================= TENTANG PAGE =======================================*/
+.tentang {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+}
+
+.tentang .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tentang .right {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tentang .right img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.visi {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+}
+
+.visi .left {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.visi .left img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.visi .right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.misi {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+}
+
+.misi .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.misi .right {
+    flex: 1;
+}
+
+.misi .right img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* ======================================= BERITA PAGE =======================================*/
+.berita-highlight {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+}
+
+.berita-highlight .left {
+    flex: 1;
+}
+
+.berita-highlight .left img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.berita-highlight .right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+
+.berita-more {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.berita-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* ======================================= GALERI PAGE =======================================*/
+.gallery-carousel {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+}
+
+.swiper {
+    width: 100%;
+    height: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    display: none;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    color: #333;
+}
+
+.swiper-button-prev i,
+.swiper-button-next i {
+    color: #000;
+    font-size: 15px;
+}
+
+/* ======================================= GALLERY PAGE =======================================*/
+
+.gallery {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.gallery h1 {
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.gallery a {
+    margin-top: 50px;
+    align-self: center;
+}
+
+.gallery .content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.gallery .content img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+footer {
+    background-color: #000;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 100px 20px;
+
+}
+
+.footer-content {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    color: #FFFFFF;
+    gap: 150px;
+}
+
+.footer-content .left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-content .right {
+    flex: 1.5;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer-content .links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-content .links .child {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.footer-content .links .child a {
+    font-weight: 400;
+    color: #FFFFFF;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.footer-content .links .child i {
+    margin-right: 10px;
+}
+
+.footer-content .links .child a:hover {
+    transform: translateY(-3px);
+}
+
+.social-icons {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 50px;
+    transition: all 0.3s;
+}
+
+.social-icons img:hover {
+    transform: translateY(-3px);
+}
+
+.copyright {
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.copyright p {
+    color: #FFFFFF;
+}
+
+/* ======================================= CONTACT PAGE =======================================*/
+.contact {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact h1 {
+    margin-bottom: 50px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-grid {
+    display: flex;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.form-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-right {
+    flex: 1;
+    display: flex;
+}
+
+.form-left input,
+.form-right textarea {
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    font-size: 14px;
+}
+
+.form-right textarea {
+    height: 100%;
+    resize: none;
+}
+
+.contact-info {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-card img {
+    width: 100px;
+}
+
+.maps {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.maps iframe {
+    width: 100%;
+    height: 500px;
+    border-radius: 12px;
+}
+
+.berita-detail {
+    max-width: 900px;
+    margin: auto;
+}
+
+.featured-image {
+    margin-bottom: 25px;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.berita-meta {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+.berita-content {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #333;
+}
+
+.berita-content h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.berita-content p {
+    margin-bottom: 18px;
+}

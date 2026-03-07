@@ -5,21 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tasty Food</title>
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
-
-    <!-- FONT -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- AOS -->
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    @include('layouts.components.link')
 </head>
 
 <body>
@@ -30,11 +16,11 @@
                 <h1>Tasty Food</h1>
             </div>
             <div class="nav-link">
-                <a href="#">Home</a>
-                <a href="#">Tentang</a>
-                <a href="#">Berita</a>
-                <a href="#">Galeri</a>
-                <a href="#">Kontak</a>
+                <a href="{{ route('home') }}">Home</a>
+                <a href="{{ route('tentang') }}">Tentang</a>
+                <a href="{{ route('berita') }}">Berita</a>
+                <a href="{{ route('galeri') }}">Galeri</a>
+                <a href="{{ route('kontak') }}">Kontak</a>
             </div>
         </div>
     </header>
@@ -46,11 +32,11 @@
                 <h1>Tasty Food</h1>
             </div>
             <div class="nav-link">
-                <a href="#">Home</a>
-                <a href="#">Tentang</a>
-                <a href="#">Berita</a>
-                <a href="#">Galeri</a>
-                <a href="#">Kontak</a>
+                <a href="{{ route('home') }}">Home</a>
+                <a href="{{ route('tentang') }}">Tentang</a>
+                <a href="{{ route('berita') }}">Berita</a>
+                <a href="{{ route('galeri') }}">Galeri</a>
+                <a href="{{ route('kontak') }}">Kontak</a>
             </div>
         </div>
     </header>
@@ -62,7 +48,7 @@
                 <p>Tasty Food menghadirkan hidangan lezat dengan bahan berkualitas dan resep pilihan yang memadukan cita
                     rasa lokal dan internasional. Kami percaya bahwa setiap makanan harus memberikan pengalaman yang tak
                     terlupakan bagi setiap pelanggan.</p>
-                <a class="btn-black" href="#">TENTANG KAMI</a>
+                <a class="btn-black" href="{{ route('tentang') }}">TENTANG KAMI</a>
             </div>
             <div class="hero-img">
                 <img src="{{ asset('images/hero.png') }}" alt="hero-img">
@@ -223,8 +209,8 @@
     </section>
     <section class="wrapper-white-1">
         <div class="gallery-home">
-            <h1>GALERI KAMI</h1>
-            <div class="content">
+            <h1 data-aos="fade-up">GALERI KAMI</h1>
+            <div class="content" data-aos="fade-up">
                 <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
                 <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
                 <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
@@ -232,7 +218,7 @@
                 <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
                 <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
             </div>
-            <a class="btn-black" href="#">LIHAT LEBIH BANYAK</a>
+            <a class="btn-black" href="{{ route('galeri') }}" data-aos="fade-up">LIHAT LEBIH BANYAK</a>
         </div>
     </section>
     <div id="scrollTop">
@@ -241,64 +227,10 @@
         </svg>
         <i class="fa-solid fa-arrow-up"></i>
     </div>
-    <script>
-        window.addEventListener("scroll", function () {
 
-            const header = document.getElementById("headerSticky");
+    @include('layouts.partials.footer')
 
-            if (window.scrollY > 150) {
-                header.classList.add("show");
-            } else {
-                header.classList.remove("show");
-            }
-
-        });
-    </script>
-    <script>
-
-        const scrollBtn = document.getElementById("scrollTop");
-        const circle = document.querySelector("#scrollTop circle");
-
-        const circumference = 138;
-
-        window.addEventListener("scroll", function () {
-
-            let scrollTop = document.documentElement.scrollTop;
-            let scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-
-            let progress = scrollTop / scrollHeight;
-
-            let offset = circumference - progress * circumference;
-
-            circle.style.strokeDashoffset = offset;
-
-            if (scrollTop > 300) {
-                scrollBtn.classList.add("show");
-            } else {
-                scrollBtn.classList.remove("show");
-            }
-
-        });
-
-        scrollBtn.addEventListener("click", function () {
-
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
-
-        });
-
-    </script>
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-    <script>
-        AOS.init({
-            duration: 800,
-            easing: 'ease-in-out',
-            once: true,
-            offset: 100
-        });
-    </script>
+    @include('layouts.components.script')
 </body>
 
 </html>
