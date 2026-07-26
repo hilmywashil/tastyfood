@@ -11,17 +11,15 @@
 
                 <div class="swiper-wrapper">
 
-                    <div class="swiper-slide">
-                        <img src="{{ asset('images/bg.jpg') }}">
-                    </div>
-
-                    <div class="swiper-slide">
-                        <img src="{{ asset('images/bg.jpg') }}">
-                    </div>
-
-                    <div class="swiper-slide">
-                        <img src="{{ asset('images/bg.jpg') }}">
-                    </div>
+                    @forelse($carouselGaleri as $galeri)
+                        <div class="swiper-slide">
+                            <img src="{{ asset('storage/' . $galeri->image) }}">
+                        </div>
+                    @empty
+                        <div class="swiper-slide">
+                            <img src="{{ asset('images/image-6.jpg') }}">
+                        </div>
+                    @endforelse
 
                 </div>
 
@@ -41,14 +39,13 @@
     <section class="wrapper-white-1">
         <div class="gallery">
             <div class="content" data-aos="fade-up">
-                <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
-                <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
-                <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
-                <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
-                <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
-                <img src="{{ asset('images/bg.jpg') }}" alt="Galeri">
+                @forelse($gridGaleri as $galeri)
+                    <img src="{{ asset('storage/' . $galeri->image) }}" alt="Galeri">
+                @empty
+                    <img src="{{ asset('images/image-1.jpg') }}" alt="Galeri">
+                @endforelse
             </div>
-            <div class="pagination" data-aos="fade-up">
+            {{-- <div class="pagination" data-aos="fade-up">
                 <a href="#" class="page-btn prev">
                     <i class="fa-solid fa-angle-left"></i>
                 </a>
@@ -61,7 +58,7 @@
                 <a href="#" class="page-btn next">
                     <i class="fa-solid fa-angle-right"></i>
                 </a>
-            </div>
+            </div> --}}
         </div>
 
     </section>

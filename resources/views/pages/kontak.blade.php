@@ -9,18 +9,23 @@
         <div class="contact">
             <h1>KONTAK KAMI</h1>
 
-            <form class="contact-form">
-
+            @if (session('success'))
+                <div class="badge-success">
+                    Pesan Anda telah terkirim!
+                </div>
+            @endif
+            <form class="contact-form" action="{{ route('kontak.store') }}" method="POST">
+                @csrf
                 <div class="form-grid">
 
                     <div class="form-left">
-                        <input type="text" placeholder="Subject">
-                        <input type="text" placeholder="Name">
-                        <input type="email" placeholder="Email">
+                        <input type="text" name="subjek" placeholder="Subject">
+                        <input type="text" name="nama" placeholder="Name">
+                        <input type="email" name="email" placeholder="Email">
                     </div>
 
                     <div class="form-right">
-                        <textarea placeholder="Message"></textarea>
+                        <textarea name="pesan" placeholder="Message"></textarea>
                     </div>
 
                 </div>
@@ -35,7 +40,7 @@
             <div class="contact-card">
                 <img src="{{ asset('images/envelope.png') }}" alt="Contact">
                 <h2>EMAIL</h2>
-                <p>admin@tastyfood.com</p>
+                <p>admin@dapurrasa.com</p>
             </div>
             <div class="contact-card">
                 <img src="{{ asset('images/phone.png') }}" alt="Contact">

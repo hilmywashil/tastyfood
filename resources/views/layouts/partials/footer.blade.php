@@ -1,7 +1,7 @@
 <footer>
     <div class="footer-content">
         <div class="left">
-            <h1>TASTY FOOD</h1>
+            <h1>DAPUR RASA</h1>
             <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dicta, facilis, laborum blanditiis, velit
                 consectetur qui consequuntur dignissimos eaque officia quaerat nobis totam porro eveniet odit vitae
                 repellat pariatur doloribus cum?</p>
@@ -33,9 +33,9 @@
                 <h2>Contact Info</h2>
                 <div class="child">
                     <a href="mailto:hilmywashil@gmail.com" target="blank"><i class="fa fa-envelope"></i>
-                        admin@tastyfood.com</a>
+                        admin@dapurrasa.com</a>
                     <a href="https://wa.me/6283853371584" target="blank"><i class="fa fa-phone"></i> +62
-                        812-3456-7890</a>
+                        838-5337-1584</a>
                     <a href="https://maps.app.goo.gl/ud1T36yGpQz3Nzeg9" target="blank"><i class="fa fa-map-marker"></i>
                         CyberLabs, Kota Bandung</a>
                 </div>
@@ -45,5 +45,5 @@
     </div>
 </footer>
 <div class="copyright">
-    <p>Copyright © {{ date('Y') }} - Tasty Food. All rights reserved.</p>
+    <p>Copyright © {{ date('Y') }} - Dapur Rasa. All rights reserved.</p>
 </div>
